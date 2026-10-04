@@ -1,0 +1,10 @@
+VisionOpenXR SDK
+Copyright 2026 Rune Berg
+
+VisionOpenXR binaries, public headers and integration helpers are provided under Apache 2.0.
+
+Third-party components retain their own notices:
+- OpenXR headers: each framework's OpenXR-LICENSE. Each framework also carries its own LICENSE and NOTICE
+- MoltenVK: sdk/vulkan/xros/MoltenVK-LICENSE
+- Vulkan headers: third_party/vulkan_headers/LICENSE.md
+- Godot C++ bindings: integrations/godot/lib/godot_cpp_license.txt (also included with installed addons)

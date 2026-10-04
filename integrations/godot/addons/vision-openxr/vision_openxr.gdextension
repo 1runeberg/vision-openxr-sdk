@@ -1,0 +1,9 @@
+[configuration]
+
+entry_symbol = "vision_openxr_godot_init"
+compatibility_minimum = "4.8"
+
+[libraries]
+
+visionos.debug = "res://addons/vision-openxr/bin/vision-openxr.xcframework"
+macos.editor = "res://addons/vision-openxr/bin/vision-openxr-editor.macos.dylib"

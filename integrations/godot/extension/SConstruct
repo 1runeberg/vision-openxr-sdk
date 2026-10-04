@@ -1,0 +1,15 @@
+#!/usr/bin/env python
+# Copyright 2026 Rune Berg
+# SPDX-License-Identifier: Apache-2.0
+
+# Builds the C++ part of the vision_openxr GDExtension with godot-cpp, run through build.py
+
+import os
+
+env = SConscript("../../../third_party/godot-cpp/SConstruct")
+
+sdk_headers = os.path.join(ARGUMENTS["vision_openxr_sdk"], "VisionOpenXR.framework", "Headers")
+env.Append(CPPPATH=["src", sdk_headers])
+
+library = env.StaticLibrary("#build/libvision-openxr-cpp{}.a".format(env["suffix"]), Glob("src/*.cpp"))
+Default(library)

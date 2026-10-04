@@ -1,0 +1,37 @@
+{
+  "platform": "visionOS",
+  "architecture": "arm64",
+  "minimum_os": "27.0",
+  "version": "0.4.0",
+  "embedding_abi": 3,
+  "sha256": {
+    "MoltenVK-LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "MoltenVK.framework/Info.plist": "379bc69bc8b931ad8a1dce536c2af865c31ce9cc220999ecf80cf3c5e7fb0f05",
+    "MoltenVK.framework/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "MoltenVK.framework/MoltenVK": "06a4c1f8985eab380d792439cc4028536a450dfbf6b9d63062c4c98b25e0e2a7",
+    "Support/application_host.swift": "33c5132ea4d13ad909987a8d32ea363884e6f4101ac505e2e675f7f39afa7bd2",
+    "Support/immersion_host.swift": "29a4aa2d08da89670eee40176d2833fd6c0097562d3022765a52badfbd2ee88f",
+    "Support/selection_input.swift": "0b1c8cd8cd94627ffe8c82827d33d40898b8184e73571b16e0673d826ec49fdd",
+    "VisionOpenXR.framework/Headers/openxr/openxr.h": "c95add5901e57a0ffb38cac8aa8e4dd4b234be43661d819ac55dbc9ca2533170",
+    "VisionOpenXR.framework/Headers/openxr/openxr_platform.h": "1fd138d9db2de2bfc32167695e41823680196c6bc774ce196a91eaea8e76aa48",
+    "VisionOpenXR.framework/Headers/openxr/openxr_platform_defines.h": "59a5369c34013beeea505aa0465768acad558ac016bab3320780e2a653a07bfb",
+    "VisionOpenXR.framework/Headers/vision_openxr.h": "c95caa272904021121d91dcab77c5188f69c83a2db790573439fc4d8ab6fbfc5",
+    "VisionOpenXR.framework/Info.plist": "903e874baac010ef0f6ebf6504731274b8b4d809d8ff9dd5c7c554b44d1b3a04",
+    "VisionOpenXR.framework/LICENSE": "0634c446436ab1259a40f85707d77c1667154af779d987d39e4482577255e3fb",
+    "VisionOpenXR.framework/Modules/module.modulemap": "4f9128a0891a38cee115421bae76d62bcf4f705a9df127df48fcfea8d8a754b4",
+    "VisionOpenXR.framework/NOTICE": "0ad7887d9f196c2217f37362c6ab00bcfab7135f249464c8e3d57c0365b0b287",
+    "VisionOpenXR.framework/OpenXR-LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "VisionOpenXR.framework/VisionOpenXR": "50089467f8ec6b1735621ac8afefbf3160a76961eeb87e8e3ce8d52a6177599e"
+  },
+  "dependencies": {
+    "vulkan_headers": {
+      "repository": "https://github.com/KhronosGroup/Vulkan-Headers.git",
+      "commit": "e3b1eec08173d6b825cd3ac88c885a63b621504a"
+    },
+    "moltenvk": {
+      "release": "v1.4.2",
+      "archive": "https://github.com/KhronosGroup/MoltenVK/releases/download/v1.4.2/MoltenVK-all.tar",
+      "archive_sha256": "562a15a29bc358446a56a4091c5f7e08f604184187c1d34f712148b61ef17276"
+    }
+  }
+}

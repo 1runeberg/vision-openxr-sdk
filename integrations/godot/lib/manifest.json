@@ -1,0 +1,16 @@
+{
+  "godot_api": {
+    "version": "Godot Engine v4.8.dev.custom_build",
+    "sha256": "e132cba531f2820a17d10c0df6b69160593d88c901b441c5e4827d1dc1ca0ad4"
+  },
+  "godot_cpp_commit": "507ed9d840c01a3c5b2a39af8bb4000bfac30bf5",
+  "minimum_visionos": "26.0",
+  "architecture": "arm64",
+  "configuration": "template_debug",
+  "sha256": {
+    "godot_cpp_license.txt": "26a5b210d90760156ce886267ce9df235787dcc6cebfd7ecd95ef5b6fdcc95bf",
+    "vision-openxr-editor.macos.dylib": "7863566464444a8daeaaf41c1c5df81d489300d7b9a72c3cd99535ca9a78f624",
+    "vision-openxr.xcframework/Info.plist": "7c69ad4476f3e560bc0a037c5576f95a12306492ff681aae51153791b2ea4c23",
+    "vision-openxr.xcframework/xros-arm64/libvision-openxr.a": "60d0a84e0aa67c187606af39e2f0cb6212ad93e20252febb408667416ad1e171"
+  }
+}
