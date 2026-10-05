@@ -42,7 +42,7 @@ flowchart LR
 ```
 
 - **Godot** reuses its own OpenXR backend and Metal renderer. The addon plugs the host into
-  a small hook in a Godot fork, so the engine has no vision-openxr code. See
+  a small hook in the [Godot fork](https://github.com/1runeberg/godot/tree/pub/final), so the engine has no vision-openxr code. See
   [Godot integration](integrations/godot/README.md)
 - **[xrlib](https://github.com/1runeberg/xrlib)** is a native C++ OpenXR library, with xrvk as its Vulkan renderer. The
   [xrlib demos](https://github.com/1runeberg/xrlib-demos) build for Vision Pro with the Vulkan
@@ -183,7 +183,8 @@ cmake --build build/visionos --config Release
 ## Godot
 
 See [Godot integration](integrations/godot/README.md) for building the addon and exporting
-a project. It needs a Godot fork with the visionOS OpenXR runtime host hook.
+a project. It needs the [Godot fork](https://github.com/1runeberg/godot/tree/pub/final)
+with the visionOS OpenXR runtime host hook.
 
 ## Licence
 

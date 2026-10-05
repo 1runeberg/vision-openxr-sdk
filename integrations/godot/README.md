@@ -10,7 +10,8 @@ The `vision-openxr` addon runs Godot's OpenXR backend on Vision Pro with this SD
   descriptions
 - macOS editor stub so the editor loads the project without errors
 
-It needs the Godot fork with the visionOS OpenXR runtime host hook. The prebuilt addon libraries are included in `lib`, alongside their licence and
+It needs the [Godot fork](https://github.com/1runeberg/godot/tree/pub/final) (`pub/final`) with the visionOS
+OpenXR runtime host hook. The prebuilt addon libraries are included in `lib`, alongside their licence and
 package manifest. They're built against the Godot 4.8 development API recorded in the
 manifest.
 
