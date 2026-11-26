@@ -25,6 +25,9 @@ def main():
         default=root / "sdk/metal/xros",
         help="SDK directory containing VisionOpenXR.framework",
     )
+    parser.add_argument(
+        "--openxr-include", type=Path, help="Include directory containing openxr/openxr.h"
+    )
     parser.add_argument("--scons", default="scons")
     parser.add_argument("--jobs", default="8")
     args = parser.parse_args()
@@ -32,6 +35,13 @@ def main():
     build = here / "build"
     api = build / "api"
     sdk = args.sdk.resolve()
+    openxr = args.openxr_include
+    if openxr is None and args.godot_editor:
+        openxr = args.godot_editor.resolve().parents[1] / "thirdparty/openxr/include"
+
+    if openxr is None or not (openxr / "openxr/openxr.h").is_file():
+        parser.error("Pass --openxr-include or use an editor from the Godot checkout's bin directory")
+
     api.mkdir(parents=True, exist_ok=True)
 
     # Bindings have to match the engine the app is exported with, not a godot-cpp release
@@ -67,6 +77,7 @@ def main():
             f"custom_api_file={api / 'extension_api.json'}",
             f"gdextension_dir={api}",
             f"vision_openxr_sdk={sdk}",
+            f"openxr_include={openxr.resolve()}",
         ],
         cwd=here,
         check=True,

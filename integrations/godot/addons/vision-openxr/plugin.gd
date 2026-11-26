@@ -45,12 +45,28 @@ class RuntimeExport extends EditorExportPlugin:
 			linker_flags += " -framework " + framework
 
 		add_apple_embedded_platform_linker_flags(linker_flags)
-		add_apple_embedded_platform_plist_content(
+		var plist := (
 			"<key>NSWorldSensingUsageDescription</key>"
 			+ "<string>Keep the OpenXR scene anchored in your space</string>"
 			+ "<key>NSLocalNetworkUsageDescription</key>"
 			+ "<string>Connect to the Godot editor for remote debugging</string>"
 		)
+
+		# Both OpenXR hand extensions need the hands usage key. Godot adds it when native hand tracking is enabled
+		var hands: bool = (
+			ProjectSettings.get_setting("xr/openxr/extensions/hand_tracking", false)
+			or ProjectSettings.get_setting("xr/openxr/extensions/hand_interaction_profile", false)
+		)
+		if (
+			hands
+			and not ProjectSettings.get_setting("xr/visionos/enable_hand_tracking", false)
+		):
+			plist += (
+				"<key>NSHandsTrackingUsageDescription</key>"
+				+ "<string>Track your hands for OpenXR hand tracking</string>"
+			)
+
+		add_apple_embedded_platform_plist_content(plist)
 
 var exporter: RuntimeExport
 

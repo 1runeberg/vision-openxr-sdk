@@ -7,7 +7,8 @@ The `vision-openxr` addon runs Godot's OpenXR backend on Vision Pro with this SD
 - `VisionOpenXRBridge` singleton for overlay hover, `set_hover_regions()` takes an array of
   `id`, `transform` and `size` dictionaries in play-space metres
 - Export plugin that embeds `VisionOpenXR.framework` and adds the linker flags and usage
-  descriptions
+  descriptions, including the hands usage description when the project enables
+  **XR > OpenXR > Extensions > Hand Tracking** or **Hand Interaction Profile**
 - macOS editor stub so the editor loads the project without errors
 
 It needs the Godot fork with the visionOS OpenXR runtime host hook. The prebuilt addon libraries are included in `lib`, alongside their licence and
@@ -42,6 +43,12 @@ Enable **Vision OpenXR** in Project Settings > Plugins, then select your Vision 
 Deploy. Use the editor built from the same Godot fork. The addon currently supports debug
 exports only.
 
+For hand tracking, enable **XR > OpenXR > Extensions > Hand Tracking** in Project Settings.
+Godot then creates `XRHandTracker` instances for `XRHandModifier3D` and related nodes, and
+the export adds the hands usage description visionOS needs for its permission prompt.
+Also enable **Hand Interaction Profile** to bind actions to the
+`/interaction_profiles/ext/hand_interaction_ext` profile for pinch, poke, grasp and hand-ray aim.
+
 ## Rebuild the addon
 
 If your fork's extension API differs, rebuild the addon with the matching editor. This uses
@@ -51,6 +58,8 @@ the public SDK frameworks and the sources in this repo:
 git submodule update --init third_party/godot-cpp
 python3 integrations/godot/extension/build.py --godot-editor /path/to/godot/bin/godot.macos.editor.arm64
 ```
+
+The build uses the OpenXR headers in the editor's Godot checkout. Pass `--openxr-include /path/to/include` if your editor is installed elsewhere.
 
 Pass `--extension-build integrations/godot/extension/build` to `prepare_export.py` or
 `install_addon.py` to use the rebuilt libraries. Pass `--godot-editor` again whenever the

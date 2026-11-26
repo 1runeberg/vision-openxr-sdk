@@ -9,7 +9,7 @@ import os
 env = SConscript("../../../third_party/godot-cpp/SConstruct")
 
 sdk_headers = os.path.join(ARGUMENTS["vision_openxr_sdk"], "VisionOpenXR.framework", "Headers")
-env.Append(CPPPATH=["src", sdk_headers])
+env.Append(CPPPATH=["src", sdk_headers, ARGUMENTS["openxr_include"]])
 
 library = env.StaticLibrary("#build/libvision-openxr-cpp{}.a".format(env["suffix"]), Glob("src/*.cpp"))
 Default(library)

@@ -2,4 +2,4 @@ VisionOpenXR
 Copyright 2026 Rune Berg
 
 VisionOpenXR binaries and public headers are provided under Apache 2.0, see LICENSE.
-OpenXR headers are Copyright The Khronos Group Inc., see OpenXR-LICENSE.
+Built with the Khronos OpenXR headers, see OpenXR-LICENSE.
