@@ -1,4 +1,4 @@
-// Copyright 2026 Rune Berg
+// Copyright 2026-27 Rune Berg
 // SPDX-License-Identifier: Apache-2.0
 
 // The runtime is visionOS-only, so the macOS editor stub registers nothing
