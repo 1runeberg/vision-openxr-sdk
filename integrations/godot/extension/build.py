@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright 2026 Rune Berg
+# Copyright 2026-27 Rune Berg
 # SPDX-License-Identifier: Apache-2.0
 """Build the vision-openxr GDExtension: a static xcframework for visionOS and a macOS editor stub"""
 

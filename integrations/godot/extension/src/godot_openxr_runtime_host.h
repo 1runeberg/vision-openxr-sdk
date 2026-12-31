@@ -1,4 +1,4 @@
-// Copyright 2026 Rune Berg
+// Copyright 2026-27 Rune Berg
 // SPDX-License-Identifier: Apache-2.0
 
 // Mirrors platform/visionos/openxr_runtime_host.h in the Godot engine, keep them in sync

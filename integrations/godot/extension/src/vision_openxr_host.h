@@ -1,4 +1,4 @@
-// Copyright 2026 Rune Berg
+// Copyright 2026-27 Rune Berg
 // SPDX-License-Identifier: Apache-2.0
 
 // Swift host in vision_openxr_host.swift, called through the engine hook on the main thread

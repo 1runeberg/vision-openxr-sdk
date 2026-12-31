@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-# Copyright 2026 Rune Berg
+# Copyright 2026-27 Rune Berg
 # SPDX-License-Identifier: Apache-2.0
 
 # Builds the C++ part of the vision_openxr GDExtension with godot-cpp, run through build.py
